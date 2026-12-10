@@ -1,5 +1,7 @@
 # Affirmative Resolution of Lyapin's Notebook Problem 5.3 (`MATH-10008`): Every Periodic Commutative Semigroup Embeds in the Power Semigroup of a Periodic Abelian Group
 
+[![unsolved-science PR #4901](https://img.shields.io/badge/unsolved--science-PR%20%234901-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4901)
+
 This repository contains a complete, machine-verified affirmative resolution of **Problem 5.3** (S. G. Bershadsky & S. I. Kublanovsky) from:
 
 > *The Lyapin's Notebook: Unsolved Problems in the Theory of Semigroups* (`arXiv:2604.04763`, April 2026, Section 5; continuation of *The Sverdlovsk Notebook*).
