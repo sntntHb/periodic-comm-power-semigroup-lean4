@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4901](https://img.shields.io/badge/unsolved--science-PR%20%234901-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4901)
 [![Verify Lean 4](https://github.com/sntntHb/periodic-comm-power-semigroup-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/periodic-comm-power-semigroup-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075919.svg)](https://doi.org/10.5281/zenodo.25075919)
 
 This repository contains a complete, machine-verified affirmative resolution of **Problem 5.3** (S. G. Bershadsky & S. I. Kublanovsky) from:
 
