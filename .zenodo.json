@@ -1,0 +1,23 @@
+{
+  "title": "Affirmative Resolution of Lyapin's Notebook Problem 5.3 (MATH-10008): Every Periodic Commutative Semigroup Embeds in the Power Semigroup of a Periodic Abelian Group",
+  "description": "Pure Lean 4 (Init-only) proof of Problem 5.3 of Bershadsky & Kublanovsky (Lyapin's Notebook arXiv:2604.04763 / MATH-10008): every periodic commutative semigroup embeds in the power semigroup of a periodic Abelian group",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2604.04763",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

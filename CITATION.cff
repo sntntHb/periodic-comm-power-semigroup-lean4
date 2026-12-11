@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Affirmative Resolution of Lyapin's Notebook Problem 5.3 (MATH-10008): Every Periodic Commutative Semigroup Embeds in the Power Semigroup of a Periodic Abelian Group"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/periodic-comm-power-semigroup-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
